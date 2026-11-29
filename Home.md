@@ -1,0 +1,1 @@
+Ce wiki documente PocketBase 0.40.6. 
